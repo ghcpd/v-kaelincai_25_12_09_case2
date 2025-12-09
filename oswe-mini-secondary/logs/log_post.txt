@@ -1,0 +1,7 @@
+Scenario runner produced results_post.json; summary:
+
+Total cases: 5
+Succeeded: 3
+Failed: 2
+
+See results/results_post.json for full details.

@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "case": "case_success",
+      "idempotency_key": "idem-success",
+      "status": "CONFIRMED",
+      "request_id": "1e7d4930-0f31-4ed9-9905-84dd7f3d1066",
+      "calendar_created_attempts": 1,
+      "notification_attempts": 1
+    },
+    {
+      "case": "case_idempotent_duplicate",
+      "idempotency_key": "idem-dup",
+      "status": "CONFIRMED",
+      "request_id": "36061b14-42de-409b-9b06-699a37f80509",
+      "calendar_created_attempts": 1,
+      "notification_attempts": 1
+    },
+    {
+      "case": "case_calendar_transient_failure",
+      "idempotency_key": "idem-transient",
+      "status": "CONFIRMED",
+      "request_id": "17173ceb-e555-448d-b8e2-ee4cfc3d0636",
+      "calendar_created_attempts": 2,
+      "notification_attempts": 1
+    },
+    {
+      "case": "case_notification_failure_compensate",
+      "idempotency_key": "idem-compensate",
+      "status": "FAILED",
+      "error": "notification error",
+      "request_id": "4e672061-1f1a-4119-b01d-b993152ce3cf",
+      "appointment_status": "CANCELLED",
+      "calendar_attempts": 1,
+      "notification_attempts": 3
+    },
+    {
+      "case": "case_circuit_breaker_trips",
+      "idempotency_key": "idem-cb",
+      "status": "FAILED",
+      "error": "calendar error",
+      "request_id": "4d87038e-4a67-41a5-b8cf-7c86968cfdeb",
+      "appointment_status": "PENDING",
+      "calendar_attempts": 4,
+      "notification_attempts": 0
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "success": 3,
+    "failed": 2
+  }
+}
