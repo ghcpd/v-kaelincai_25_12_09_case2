@@ -1,0 +1,4 @@
+2025-12-09 13:15:13,996 INFO [aeb7f6d3-d65b-4a56-bbe9-1d15101b38a7] Appointment created | {'appt_id': '9ac17bdb-b5c2-4d1e-9701-5227e93753c9'}
+2025-12-09 13:15:13,997 INFO [aeb7f6d3-d65b-4a56-bbe9-1d15101b38a7] Outbox appended | {'appointment_id': '9ac17bdb-b5c2-4d1e-9701-5227e93753c9', 'outbox_len': 1}
+2025-12-09 13:15:13,997 INFO [c8c0f5c3-cd87-4694-96a6-ed99fe24a384] Delivering outbox | {'appointment_id': '9ac17bdb-b5c2-4d1e-9701-5227e93753c9', 'retries': 0}
+2025-12-09 13:15:13,997 INFO [c8c0f5c3-cd87-4694-96a6-ed99fe24a384] Outbox message sent | {'appointment_id': '9ac17bdb-b5c2-4d1e-9701-5227e93753c9'}

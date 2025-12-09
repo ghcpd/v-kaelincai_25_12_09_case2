@@ -1,0 +1,56 @@
+{
+  "aggregated_metrics.json": {
+    "circuit_compensation.json": {
+      "success": true,
+      "circuit_open_until": 1765257268.5715048,
+      "state": "CANCELLED"
+    },
+    "healthy.json": {
+      "success": true,
+      "retries": 0,
+      "notifier_calls": 1
+    },
+    "idempotency.json": {
+      "success": true,
+      "outbox_len": 1
+    },
+    "reconcile.json": {
+      "success": true,
+      "notifier_calls": 3
+    },
+    "retry_success.json": {
+      "success": true,
+      "notifier_calls": 3
+    },
+    "saga.json": {
+      "success": true,
+      "outbox_len": 2
+    }
+  },
+  "circuit_compensation.json": {
+    "success": true,
+    "circuit_open_until": 1765259315.0985982,
+    "state": "CANCELLED"
+  },
+  "healthy.json": {
+    "success": true,
+    "retries": 0,
+    "notifier_calls": 1
+  },
+  "idempotency.json": {
+    "success": true,
+    "outbox_len": 1
+  },
+  "reconcile.json": {
+    "success": true,
+    "notifier_calls": 3
+  },
+  "retry_success.json": {
+    "success": true,
+    "notifier_calls": 3
+  },
+  "saga.json": {
+    "success": true,
+    "outbox_len": 2
+  }
+}
