@@ -1,0 +1,7 @@
+{
+  "test-immediate-1": {"status": "success", "slot": "09:00"},
+  "test-pending-2": {"status": "success", "slot": "11:00"},
+  "test-delayed-3": {"status": "success", "slot": "14:00"},
+  "test-failure-4": {"status": "failure"},
+  "test-constraint-5": {"status": "success", "slot": "10:00"}
+}
