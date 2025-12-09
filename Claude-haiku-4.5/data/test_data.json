@@ -1,0 +1,55 @@
+[
+  {
+    "test_case": "test_happy_path_small_positive",
+    "description": "Small graph with positive weights; expect Dijkstra",
+    "graph_path": "data/small_positive_graph.json",
+    "start": "A",
+    "end": "B",
+    "expected_path": ["A", "C", "B"],
+    "expected_cost": 3.0,
+    "expected_algorithm": "dijkstra",
+    "timeout_ms": 5000
+  },
+  {
+    "test_case": "test_negative_weights_bellman_ford",
+    "description": "Negative edge; expect Bellman-Ford and optimal path",
+    "graph_path": "data/negative_weight_graph.json",
+    "start": "A",
+    "end": "B",
+    "expected_path": ["A", "C", "D", "F", "B"],
+    "expected_cost": 1.0,
+    "expected_algorithm": "bellman_ford",
+    "timeout_ms": 5000
+  },
+  {
+    "test_case": "test_unreachable_destination",
+    "description": "No path exists; expect ERROR_NO_PATH",
+    "graph_path": "data/disconnected_graph.json",
+    "start": "A",
+    "end": "D",
+    "expected_error_code": "NoPathFound",
+    "expected_status": "ERROR_NO_PATH",
+    "timeout_ms": 5000
+  },
+  {
+    "test_case": "test_medium_graph_path",
+    "description": "Medium graph; verify shortest path via intermediate nodes",
+    "graph_path": "data/medium_graph.json",
+    "start": "N0",
+    "end": "N9",
+    "expected_path": ["N0", "N5", "N9"],
+    "expected_cost": 6.0,
+    "expected_algorithm": "dijkstra",
+    "timeout_ms": 5000
+  },
+  {
+    "test_case": "test_same_source_destination",
+    "description": "Source == Destination; expect ERROR_INVALID_INPUT",
+    "graph_path": "data/small_positive_graph.json",
+    "start": "A",
+    "end": "A",
+    "expected_error_code": "start_node and end_node must be different",
+    "expected_status": "ERROR_INVALID_INPUT",
+    "timeout_ms": 5000
+  }
+]

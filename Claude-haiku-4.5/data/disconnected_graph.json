@@ -1,0 +1,6 @@
+{
+  "edges": [
+    {"source": "A", "target": "B", "weight": 1},
+    {"source": "C", "target": "D", "weight": 1}
+  ]
+}

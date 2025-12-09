@@ -1,0 +1,15 @@
+{
+  "edges": [
+    {"source": "N0", "target": "N1", "weight": 1},
+    {"source": "N1", "target": "N2", "weight": 1},
+    {"source": "N2", "target": "N3", "weight": 1},
+    {"source": "N3", "target": "N4", "weight": 1},
+    {"source": "N4", "target": "N5", "weight": 1},
+    {"source": "N5", "target": "N6", "weight": 1},
+    {"source": "N6", "target": "N7", "weight": 1},
+    {"source": "N7", "target": "N8", "weight": 1},
+    {"source": "N8", "target": "N9", "weight": 1},
+    {"source": "N0", "target": "N5", "weight": 3},
+    {"source": "N5", "target": "N9", "weight": 3}
+  ]
+}
