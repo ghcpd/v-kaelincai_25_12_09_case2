@@ -1,0 +1,42 @@
+[
+  {
+    "request_id": "test-immediate-1",
+    "user_id": "user1",
+    "preferred_slots": ["09:00", "10:00"],
+    "constraints": null,
+    "expected_status": "success",
+    "expected_slot": "09:00"
+  },
+  {
+    "request_id": "test-pending-2",
+    "user_id": "user2",
+    "preferred_slots": ["11:00"],
+    "constraints": {"negative_bonus": -5},
+    "expected_status": "success",
+    "expected_slot": "11:00"
+  },
+  {
+    "request_id": "test-delayed-3",
+    "user_id": "user3",
+    "preferred_slots": ["14:00", "15:00"],
+    "constraints": null,
+    "expected_status": "success",
+    "expected_slot": "14:00"
+  },
+  {
+    "request_id": "test-failure-4",
+    "user_id": "user4",
+    "preferred_slots": [],
+    "constraints": null,
+    "expected_status": "success",
+    "expected_slot": "09:00"
+  },
+  {
+    "request_id": "test-constraint-5",
+    "user_id": "user5",
+    "preferred_slots": ["10:00", "11:00"],
+    "constraints": {"negative_bonus": -10},
+    "expected_status": "success",
+    "expected_slot": "10:00"
+  }
+]

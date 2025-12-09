@@ -1,0 +1,27 @@
+[
+  {
+    "scenario": "healthy_path",
+    "request": {"request_id": "healthy-1", "user_id": "u1", "preferred_slots": ["09:00"]},
+    "expected": {"status": "success", "slot": "09:00"}
+  },
+  {
+    "scenario": "negative_constraint",
+    "request": {"request_id": "neg-1", "user_id": "u2", "preferred_slots": ["10:00"], "constraints": {"bonus": -5}},
+    "expected": {"status": "success", "slot": "10:00"}
+  },
+  {
+    "scenario": "timeout_simulation",
+    "request": {"request_id": "timeout-1", "user_id": "u3", "preferred_slots": ["11:00"]},
+    "expected": {"status": "failure"}
+  },
+  {
+    "scenario": "retry_scenario",
+    "request": {"request_id": "retry-1", "user_id": "u4", "preferred_slots": ["14:00"]},
+    "expected": {"status": "success", "slot": "14:00"}
+  },
+  {
+    "scenario": "compensation_needed",
+    "request": {"request_id": "comp-1", "user_id": "u5", "preferred_slots": ["15:00"]},
+    "expected": {"status": "failure"}
+  }
+]
